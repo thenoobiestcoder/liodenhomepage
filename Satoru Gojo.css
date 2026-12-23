@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+ 
+body {font-family: "Playfair Display", serif;}
+ 
+.topbar {font-family: "Playfair Display", serif;}
+ 
+.navbar {font-family: "Playfair Display", serif;}
+
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://i.pinimg.com/originals/1e/8d/3e/1e8d3ee43cfb5241fc16bedb42ec6fcc.jpg?nii=t') center center fixed;
+background-size: 100%;
+color: #HEX; } }
+
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #HEX;#dde7e4}
+::-webkit-scrollbar-thumb {
+background: #HEX;#f5fffc } 
+:root {
+scrollbar-color: #3E3D1E #A28E6B !important;
+scrollbar-width: auto;}
+
+h1 {
+color: #HEX !important;
+font-size: 64px;
+text-align: center !important;}
+
+h2 {
+color: #HEX !important;
+font-size: 24px;}
+
+h3 {
+color: #HEX !important;
+font-size: 18px;}
+ 
+a:link,
+a:visited {
+color: #HEX !important;
+background: none !important; }
